@@ -1,6 +1,6 @@
 resource "aws_instance" "server" {
   ami           = "ami-006f82a1d5a27da54"
-  instance_type = "t3.xlarge"
+  instance_type = "t3.micro"
   key_name      = "key-pem"
 
   tags = {
